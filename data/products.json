@@ -1,0 +1,15 @@
+
+db.products.drop();
+db.products.insertMany(
+[
+  {"name":"Plantilla Web","description":"Plantilla responsive","price":50,"seller_id":{"$oid":"67d8f1234567890abcde2000"},"category_id":{"$oid":"67d8f1234567890abcde3000"},"is_active":true},
+  {"name":"Auditoría SEO","description":"Auditoría completa","price":120,"seller_id":{"$oid":"67d8f1234567890abcde2001"},"category_id":{"$oid":"67d8f1234567890abcde3001"},"is_active":true},
+  {"name":"Mentoría Python","description":"1 hora Python","price":80,"seller_id":{"$oid":"67d8f1234567890abcde2000"},"category_id":{"$oid":"67d8f1234567890abcde3002"},"is_active":true},
+  {"name":"Soporte FastAPI","description":"Debug FastAPI","price":60,"seller_id":{"$oid":"67d8f1234567890abcde2002"},"category_id":{"$oid":"67d8f1234567890abcde3003"},"is_active":true},
+  {"name":"Curso MongoDB","description":"Basics NoSQL","price":100,"seller_id":{"$oid":"67d8f1234567890abcde2001"},"category_id":{"$oid":"67d8f1234567890abcde3004"},"is_active":true},
+  {"name":"Plantilla App","description":"Mobile template","price":70,"seller_id":{"$oid":"67d8f1234567890abcde2000"},"category_id":{"$oid":"67d8f1234567890abcde3000"},"is_active":true},
+  {"name":"Auditoría DB","description":"DB review","price":150,"seller_id":{"$oid":"67d8f1234567890abcde2001"},"category_id":{"$oid":"67d8f1234567890abcde3001"},"is_active":true},
+  {"name":"Mentoría JS","description":"JS advanced","price":90,"seller_id":{"$oid":"67d8f1234567890abcde2002"},"category_id":{"$oid":"67d8f1234567890abcde3002"},"is_active":true},
+  {"name":"Soporte Supabase","description":"Supabase help","price":55,"seller_id":{"$oid":"67d8f1234567890abcde2000"},"category_id":{"$oid":"67d8f1234567890abcde3003"},"is_active":true},
+  {"name":"Curso FastAPI","description":"API dev","price":110,"seller_id":{"$oid":"67d8f1234567890abcde2001"},"category_id":{"$oid":"67d8f1234567890abcde3004"},"is_active":true}
+])

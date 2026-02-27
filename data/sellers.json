@@ -1,0 +1,10 @@
+use('cdo');
+db.sellers.drop();
+db.sellers.insertMany(
+
+[
+  {"name":"AntonyMRuiz","email":"antony@seller.co","created_at":{"$date":"2026-02-19T09:00:00Z"}},
+  {"name":"Seller Pro","email":"pro@seller.co","created_at":{"$date":"2026-02-20T10:00:00Z"}},
+  {"name":"Digital Shop","email":"shop@seller.co","created_at":{"$date":"2026-02-21T11:00:00Z"}}
+]
+)

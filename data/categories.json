@@ -1,0 +1,10 @@
+use('cdo');
+db.categories.drop();
+db.categories.insertMany(
+[
+  {"name":"Plantillas","description":"Plantillas digitales"},
+  {"name":"Auditorías","description":"Servicios de auditoría"},
+  {"name":"Mentorías","description":"Sesiones de mentoring"},
+  {"name":"Soporte Técnico","description":"Asistencia técnica"},
+  {"name":"Cursos","description":"Cursos online"}
+])
